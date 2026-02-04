@@ -1,0 +1,255 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: linear-gradient(to right, #3d251e, #000000);
+}
+
+h1 {
+	font-size: 3rem;
+	padding-left: 5%;
+	padding-top: 3rem;
+	color: #D4B373;
+	font-family: "Caveat", cursive;
+}
+
+h2 {
+	font-size: 2.5rem;
+	text-align: center;
+	color: #D4B373;
+	font-family: "Caveat", cursive;
+}
+
+h4 {
+	font-size: 3rem;
+	padding-left: 5%;
+	padding-top: 2rem;
+	color: #D4B373;
+	font-family: "Caveat", cursive;
+}
+
+.section h2 {
+	font-size: 3rem;
+	padding-top: 2rem;
+	text-align: center;
+}
+
+.p1 {
+	color: #D4B373;
+	font-size: 2rem;
+	padding-left: 5%;
+	padding-bottom: 3rem;
+	font-family: "Caveat", cursive;
+}
+
+.p2 {
+	color: #D4B373;
+	font-size: 2.2rem;
+	font-family: "Caveat", cursive;
+	text-align: center;
+}
+
+#main {
+	background-image: url("main2.png");
+	background-size: cover;
+	background-position: center;
+	min-height: 60vh;
+}
+
+.container {
+	display: flex;
+	flex-direction: row-reverse;
+	background-color: #D4B373;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+}
+
+.container div {
+	background-color: #D4B373;
+	width: 120px;
+	margin: 10px;
+	text-align: center;
+	font-size: 1.2rem;
+	border: 2px solid #2a1a15;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: transform 0.2s;
+}
+
+.container div:hover {
+	transform: scale(1.1);
+}
+
+.container div a {
+	color: black;
+	text-decoration: none;
+	display: block;
+}
+
+.container div a.active {
+	background-color: #2a1a15;
+	color: #D4B373;
+	border-radius: 5px;
+}
+
+img {
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+	padding: 2rem;
+}
+
+.footer {
+	background-color: #D4B373;
+	color: #2a1a15;
+	padding: 2rem;
+	margin-top: 2rem;
+	text-align: center;
+	font-size: 1.2rem;
+}
+
+.footer-header {
+	color: #2a1a15;
+	text-align: left;
+	font-size: 2rem;
+	margin-bottom: 1rem;
+}
+
+.p3 {
+	color: #2a1a15;
+	text-align: left;
+	font-size: 1.2rem;
+}
+
+.box-drinks {
+	margin: 5%;
+	margin-top: 6rem;
+	margin-bottom: 6rem;
+	color: #D4B373;
+	outline: #2a1a15 ridge 20px;
+	background-color: #2a1a15;
+	padding: 1rem;
+}
+
+.drinks {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+}
+
+.drinks > div {
+	flex: 1;
+	text-align: center;
+}
+
+.drinks img {
+	display: block;
+	margin: 0 auto;
+	width: 180px;
+	border: 2px solid #D4B373;
+}
+
+.box-öppettider {
+	margin: 25%;
+	margin-top: 6rem;
+	margin-bottom: 6rem;
+	color: #D4B373;
+	outline: #2a1a15 ridge 20px;
+	background-color: #2a1a15;
+	padding: 1rem;
+	border: 2px solid #D4B373;
+}
+
+.content {
+	max-width: 1100px;
+	margin: auto;
+	padding: 2rem;
+	text-align: center;
+}
+
+.image-section {
+	text-align: center;
+}
+
+.image-section img {
+	width: 100%;
+	max-width: 500px;
+	margin: 2rem auto;
+	border: 3px solid #D4B373;
+}
+
+.menu-section {
+	background-color: #2a1a15;
+	color: #D4B373;
+	padding: 2rem;
+	margin-bottom: 3rem;
+	border: 3px solid #D4B373;
+	border-radius: 10px;
+}
+
+.menu-section h3 {
+	font-size: 3rem;
+	margin-bottom: 1.5rem;
+	font-family: "Caveat", cursive;
+	text-align: center;
+}
+
+.menu-item {
+	font-size: 2.5rem;
+	margin-bottom: 1rem;
+	font-family: "Caveat", cursive;
+	text-align: center;
+}
+
+.allergy-box {
+	background-color: #D4B373;
+	color: #2a1a15;
+	padding: 1.5rem;
+	margin: 3rem 0;
+	border: 3px solid #2a1a15;
+	border-radius: 10px;
+	outline: #2a1a15 ridge 15px;
+	text-align: center;
+}
+
+@media (max-width: 768px) {
+
+	h1, h2 {
+		font-size: 2.2rem;
+		padding-left: 1rem;
+	}
+
+	.section h2 {
+		font-size: 2.2rem;
+	}
+
+	.p1, .p2 {
+		font-size: 1.6rem;
+		padding-left: 1rem;
+		padding-right: 1rem;
+	}
+
+	.container {
+		justify-content: center;
+	}
+
+	.container div {
+		width: 45%;
+		font-size: 1rem;
+	}
+
+	.dryckor {
+		flex-direction: column;
+	}
+
+	.menu-section h3 {
+		font-size: 2.2rem;
+	}
+
+	.menu-item {
+		font-size: 1.8rem;
+	}
+}
